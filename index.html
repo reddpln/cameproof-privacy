@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CameProof — Privacy Policy & Terms of Service</title>
-    <meta name="description" content="Official Privacy Policy and Terms of Use for CameProof for iOS. Local-first, verified timestamp and GPS documentation camera.">
+    <meta name="description" content="Official Privacy Policy and Terms of Use for CameProof for iOS. Camera with date, time and optional location stamps.">
     <style>
         :root {
             --primary: #00E599;
@@ -300,7 +300,7 @@
         </div>
 
         <div class="callout">
-            <p><strong>🔒 Local-First, Privacy-First Architecture:</strong> CameProof does NOT operate remote media servers. Your captured photos, recorded videos, and GPS coordinates remain strictly on your device and in your local Apple Photos library.</p>
+            <p>CameProof processes media on your device. With permission it also saves a copy to Apple Photos. Your iCloud Photos and device backup settings apply. CameProof has no media servers.</p>
         </div>
 
         <h2>1. Overview & Privacy Philosophy</h2>
@@ -308,27 +308,27 @@
 
         <h2>2. Data We Do NOT Collect</h2>
         <ul>
-            <li><strong>No Media Uploads:</strong> Photos and videos captured using CameProof are processed and stamped locally using CoreGraphics on your device. We never transmit, inspect, or store your media on cloud servers.</li>
-            <li><strong>No Personal Profile Tracking:</strong> CameProof does not require account creation, passwords, or personal identity profiles to use the camera.</li>
-            <li><strong>No Watermark Exfiltration:</strong> Stamped notes, company names, and custom logos reside entirely on your device.</li>
+            <li>CameProof stamps photos and videos on your device. We do not operate a server for your captures.</li>
+            <li>You can use the camera without a CameProof account.</li>
+            <li>Notes, company names and logos are visible to anyone you share stamped media with.</li>
         </ul>
 
         <h2>3. Device Permissions & Usage</h2>
         <ul>
-            <li><strong>Camera (NSCameraUsageDescription):</strong> Required exclusively to stream real-time viewfinders and capture high-resolution photo and video evidence.</li>
-            <li><strong>Location (NSLocationWhenInUseUsageDescription):</strong> Used strictly while the camera is active to calculate verified latitude, longitude, and reverse-geocode physical street addresses onto the visual watermark ribbon. Location is never tracked in the background.</li>
-            <li><strong>Microphone (NSMicrophoneUsageDescription):</strong> Required to record audio during video proof capture. Audio is processed on-device and never sent to external servers.</li>
-            <li><strong>Photo Library (NSPhotoLibraryUsageDescription &amp; NSPhotoLibraryAddUsageDescription):</strong> Optional permission used to automatically save your captured proof photos and videos to your Camera Roll (CameProof album) and keep deletions synchronized. If Photo Library access is denied in iOS Settings, proofs are saved only inside the CameProof app gallery.</li>
+            <li>CameProof needs camera access to show a preview and capture photos and videos.</li>
+            <li><strong>Location.</strong> Optional location access adds available coordinates or addresses. Apple may receive coordinates for address lookup. Coordinates Only skips this lookup. Address Only omits the Photos geotag. Videos use the location available at recording start.</li>
+            <li>Microphone access lets you record sound with videos. You can also record silent video.</li>
+            <li><strong>Photos.</strong> Full Photos access lets CameProof organize copies in its album and synchronize deletions of linked captures. Limited access may restrict this. Without Photos access, captures stay in the app. Removing the app deletes local copies.</li>
         </ul>
 
         <h2>4. Third-Party Services &amp; Subscriptions</h2>
         <ul>
             <li><strong>In-App Purchases (StoreKit 2):</strong> Subscription transactions (CameProof Pro Weekly, Monthly, Yearly) are processed and synced directly by Apple StoreKit 2 across your personal devices signed into the same Apple ID.</li>
-            <li><strong>Advertising (Google AdMob):</strong> For non-paying (Free Tier) users, CameProof displays non-intrusive sponsor ads via Google Mobile Ads SDK. To serve ads, measure performance, and prevent fraud, Google AdMob may collect unlinked data including Device ID, Advertising Data, Product Interaction, approximate Coarse Location (inferred from IP address, separate from on-device GPS stamping), and Crash and Performance Diagnostics, subject to Apple's App Tracking Transparency (ATT) framework and Google's User Messaging Platform (UMP) GDPR/UK privacy consent. Where required, EEA/UK and regulated users can update their consent anytime via <strong>Manage Ad Privacy Options</strong> in CameProof Settings. Subscribers of CameProof Pro receive a 100% ad-free experience. See <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--primary);">Google Privacy &amp; Terms</a> for details.</li>
+            <li>The free version can show a Google AdMob banner on the home screen. After the daily allowance runs out, you can choose to watch an ad for one extra capture. Ads depend on availability. Pro removes ads. Google Mobile Ads and its consent service may process IP-derived approximate location, device identifiers, product interactions, advertising data, crash reports, performance data and other diagnostics. Google may link the first four categories to a device or user for advertising and analytics. Google also uses data for consent management, ad measurement and fraud prevention. Where permitted, device identifiers may be used for tracking. CameProof does not pass your camera media or GPS stamp to Google. You can decline tracking. Where available, choose Manage Ad Privacy Options in CameProof Settings to update consent. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</li>
         </ul>
 
         <h2>5. Data Retention &amp; Deletion</h2>
-        <p>Because media is stored locally on your device, you retain complete control over your content. When Photo Library access is granted, deleting a synced proof in CameProof or Apple Photos removes it from both locations. Please note that if Photo Library access is turned off in iOS Settings, proofs stored only inside the CameProof app will be permanently deleted if you uninstall CameProof.</p>
+        <p>If processing or saving fails, an unstamped recording may remain in the app under Gallery → Unstamped Recordings. You can export or delete it there. These originals are excluded from device backup and removed with the app. Full Photos access lets CameProof organize copies in its album and synchronize deletions of linked captures. Limited access may restrict this. Without Photos access, captures stay in the app. Removing the app deletes local copies.</p>
     </section>
 
     <!-- TERMS OF USE SECTION -->
@@ -343,11 +343,11 @@
         <p>By downloading, installing, or using CameProof, you agree to be bound by these Terms of Use and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary);">Apple Standard Licensed Application End User License Agreement (EULA)</a>.</p>
 
         <h2>2. Permitted Use &amp; Evidence Integrity Disclaimer</h2>
-        <p>CameProof is designed as a tamper-resistant visual documentation tool that permanently renders visible metadata onto captured photos and videos. You agree not to misuse the application for fraudulent representation, unlawful surveillance, or infringement of third-party privacy rights. Stamped timestamps and coordinates reflect real-time device hardware readings at the moment of capture, and do not constitute hardware cryptographic attestation or guarantee admissibility in court, arbitration, insurance, or regulatory proceedings.</p>
+        <p>The stamp uses your device clock, time zone and available location readings. It cannot verify the accuracy of the device or establish that an image or video is authentic. Files can be edited after capture. Do not use CameProof for fraudulent representation, unlawful surveillance or infringement of privacy. CameProof cannot guarantee admissibility in legal, insurance or regulatory proceedings.</p>
 
         <h2>3. Subscriptions, Free Trial &amp; Free Quota</h2>
         <ul>
-            <li><strong>Free Tier:</strong> Free tier users receive 10 free verified captures per calendar day (resetting every midnight at 00:00 local device time) and up to 60 seconds per video capture. Free users can watch optional rewarded sponsor ads for bonus captures.</li>
+            <li><strong>Free Tier:</strong> Free tier users receive 10 free captures per calendar day (resetting every midnight at 00:00 local device time) and up to 60 seconds per video capture. Free users can watch optional rewarded sponsor ads for bonus captures.</li>
             <li><strong>CameProof Pro Plans &amp; Free Trial:</strong> Weekly, Monthly, and Annual auto-renewing subscriptions (exact localized pricing shown in-app) unlock unlimited captures, custom business branding/logos, extended video recording, and completely remove all advertisements. Eligible new subscribers may redeem a 3-day free trial on the Annual Pro plan.</li>
             <li><strong>Billing, Cancellation &amp; Refunds:</strong> Payment is charged to your Apple ID account at confirmation of purchase or after any eligible free trial ends, and auto-renews unless cancelled at least 24 hours before the end of the current period in device Settings (<code>Settings &gt; Apple ID &gt; Subscriptions</code>). Tap <em>Restore</em> in the app to sync active entitlements across personal devices signed into the same Apple ID. All refund requests are handled directly by Apple at <a href="https://reportaproblem.apple.com" target="_blank" style="color: var(--primary);">reportaproblem.apple.com</a>.</li>
         </ul>
